@@ -56,16 +56,16 @@
     <Compile Include="EspecialidadesMedico.cs" />
     <Compile Include="Medico.cs" />
     <Compile Include="Paciente.cs" />
-    <Compile Include="Pacientes y Médicos.cs">
+    <Compile Include="RegistrarPacientes.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Pacientes y Médicos.Designer.cs">
-      <DependentUpon>Pacientes y Médicos.cs</DependentUpon>
+    <Compile Include="RegistrarPacientes.Designer.cs">
+      <DependentUpon>RegistrarPacientes.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Pacientes y Médicos.resx">
-      <DependentUpon>Pacientes y Médicos.cs</DependentUpon>
+    <EmbeddedResource Include="RegistrarPacientes.resx">
+      <DependentUpon>RegistrarPacientes.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
