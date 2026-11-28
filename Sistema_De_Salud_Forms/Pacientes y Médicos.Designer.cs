@@ -40,6 +40,9 @@
             this.txtTelefono = new System.Windows.Forms.TextBox();
             this.dgvPacientes = new System.Windows.Forms.DataGridView();
             this.btnRegistrarPaciente = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.cmbMedicos = new System.Windows.Forms.ComboBox();
+            this.lblMedicoSeleccionado = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPacientes)).BeginInit();
             this.SuspendLayout();
             // 
@@ -145,11 +148,42 @@
             this.btnRegistrarPaciente.Text = "Registrar paciente";
             this.btnRegistrarPaciente.UseVisualStyleBackColor = true;
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(858, 86);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(104, 13);
+            this.label1.TabIndex = 12;
+            this.label1.Text = "Seleccionar Médico:";
+            // 
+            // cmbMedicos
+            // 
+            this.cmbMedicos.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbMedicos.FormattingEnabled = true;
+            this.cmbMedicos.Location = new System.Drawing.Point(861, 102);
+            this.cmbMedicos.Name = "cmbMedicos";
+            this.cmbMedicos.Size = new System.Drawing.Size(348, 21);
+            this.cmbMedicos.TabIndex = 13;
+            this.cmbMedicos.SelectedIndexChanged += new System.EventHandler(this.cmbMedicos_SelectedIndexChanged);
+            // 
+            // lblMedicoSeleccionado
+            // 
+            this.lblMedicoSeleccionado.AutoSize = true;
+            this.lblMedicoSeleccionado.Location = new System.Drawing.Point(858, 275);
+            this.lblMedicoSeleccionado.Name = "lblMedicoSeleccionado";
+            this.lblMedicoSeleccionado.Size = new System.Drawing.Size(125, 13);
+            this.lblMedicoSeleccionado.TabIndex = 14;
+            this.lblMedicoSeleccionado.Text = "Médico elegido: Ninguno";
+            // 
             // Pacientes_y_Médicos
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1548, 657);
+            this.Controls.Add(this.lblMedicoSeleccionado);
+            this.Controls.Add(this.cmbMedicos);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.btnRegistrarPaciente);
             this.Controls.Add(this.dgvPacientes);
             this.Controls.Add(this.txtTelefono);
@@ -184,5 +218,8 @@
         private System.Windows.Forms.TextBox txtTelefono;
         private System.Windows.Forms.DataGridView dgvPacientes;
         private System.Windows.Forms.Button btnRegistrarPaciente;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ComboBox cmbMedicos;
+        private System.Windows.Forms.Label lblMedicoSeleccionado;
     }
 }

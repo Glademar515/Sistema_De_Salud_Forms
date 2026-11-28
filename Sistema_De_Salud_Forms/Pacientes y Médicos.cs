@@ -16,5 +16,19 @@ namespace Sistema_De_Salud_Forms
         {
             InitializeComponent();
         }
+        private void Pacientes_y_Médicos_Load(object sender, EventArgs e)
+        {
+            var manager = ClinicaManager.ObtenerInstancia();
+            cmbMedicos.DataSource = manager.Medicos;
+            cmbMedicos.DisplayMember = "InfoCompleta";
+        }
+
+        private void cmbMedicos_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (cmbMedicos.SelectedItem is Medico medico)
+            {
+                lblMedicoSeleccionado.Text = $"Médico elegido: {medico.InfoCompleta}";
+            }
+        }
     }
 }
