@@ -52,6 +52,7 @@
     <Compile Include="Citas y Búsqueda.Designer.cs">
       <DependentUpon>Citas y Búsqueda.cs</DependentUpon>
     </Compile>
+    <Compile Include="ClinicaManager.cs" />
     <Compile Include="EspecialidadesMedico.cs" />
     <Compile Include="Medico.cs" />
     <Compile Include="Paciente.cs" />
