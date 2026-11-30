@@ -8,10 +8,9 @@ namespace Sistema_De_Salud_Forms
 {
     public class ClinicaManager
     {
-        private static ClinicaManager _instancia;
+        private static ClinicaManager PRIVinstancia;
 
         public List<Paciente> Pacientes { get; private set; }
-        public List<Medico> Medicos { get; private set; }
 
         private ClinicaManager()
         {
@@ -20,11 +19,11 @@ namespace Sistema_De_Salud_Forms
 
         public static ClinicaManager ObtenerInstancia()
         {
-            if (_instancia == null)
+            if (PRIVinstancia == null)
             {
-                _instancia = new ClinicaManager();
+                PRIVinstancia = new ClinicaManager();
             }
-            return _instancia;
+            return PRIVinstancia;
         }
     }
 }
