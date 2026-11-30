@@ -133,24 +133,27 @@
             this.dgvPacientes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvPacientes.Location = new System.Drawing.Point(34, 241);
             this.dgvPacientes.Name = "dgvPacientes";
-            this.dgvPacientes.Size = new System.Drawing.Size(733, 175);
+            this.dgvPacientes.Size = new System.Drawing.Size(502, 175);
             this.dgvPacientes.TabIndex = 10;
             // 
             // btnRegistrarPaciente
             // 
+            this.btnRegistrarPaciente.BackColor = System.Drawing.Color.Lime;
+            this.btnRegistrarPaciente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegistrarPaciente.Location = new System.Drawing.Point(393, 56);
             this.btnRegistrarPaciente.Name = "btnRegistrarPaciente";
             this.btnRegistrarPaciente.Size = new System.Drawing.Size(143, 64);
             this.btnRegistrarPaciente.TabIndex = 11;
             this.btnRegistrarPaciente.Text = "Registrar paciente";
-            this.btnRegistrarPaciente.UseVisualStyleBackColor = true;
+            this.btnRegistrarPaciente.UseVisualStyleBackColor = false;
             this.btnRegistrarPaciente.Click += new System.EventHandler(this.btnRegistrarPaciente_Click);
             // 
             // RegistrarPacientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(792, 447);
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.ClientSize = new System.Drawing.Size(568, 447);
             this.Controls.Add(this.btnRegistrarPaciente);
             this.Controls.Add(this.dgvPacientes);
             this.Controls.Add(this.txtTelefono);

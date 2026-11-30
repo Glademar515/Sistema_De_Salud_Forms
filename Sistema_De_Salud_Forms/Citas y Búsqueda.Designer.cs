@@ -48,67 +48,72 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(48, 53);
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(26, 32);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(78, 13);
+            this.label1.Size = new System.Drawing.Size(98, 16);
             this.label1.TabIndex = 0;
             this.label1.Text = "Elegir Paciente";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(48, 90);
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(26, 65);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(72, 13);
+            this.label2.Size = new System.Drawing.Size(91, 16);
             this.label2.TabIndex = 1;
             this.label2.Text = "Ingresar Caso";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(48, 126);
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(26, 102);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(71, 13);
+            this.label3.Size = new System.Drawing.Size(90, 16);
             this.label3.TabIndex = 2;
             this.label3.Text = "Elegir Medico";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(48, 160);
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(26, 139);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(74, 13);
+            this.label4.Size = new System.Drawing.Size(95, 16);
             this.label4.TabIndex = 3;
             this.label4.Text = "Programar Dia";
             // 
             // dgvCitas
             // 
             this.dgvCitas.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvCitas.Location = new System.Drawing.Point(51, 190);
+            this.dgvCitas.Location = new System.Drawing.Point(37, 179);
             this.dgvCitas.Name = "dgvCitas";
-            this.dgvCitas.Size = new System.Drawing.Size(345, 199);
+            this.dgvCitas.Size = new System.Drawing.Size(424, 210);
             this.dgvCitas.TabIndex = 4;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(48, 411);
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(610, 42);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(61, 13);
+            this.label5.Size = new System.Drawing.Size(75, 16);
             this.label5.TabIndex = 5;
             this.label5.Text = "Buscar Cita";
             // 
             // cmbPacientes
             // 
             this.cmbPacientes.FormattingEnabled = true;
-            this.cmbPacientes.Location = new System.Drawing.Point(144, 50);
+            this.cmbPacientes.Location = new System.Drawing.Point(130, 27);
             this.cmbPacientes.Name = "cmbPacientes";
             this.cmbPacientes.Size = new System.Drawing.Size(195, 21);
             this.cmbPacientes.TabIndex = 7;
             // 
             // txtCaso
             // 
-            this.txtCaso.Location = new System.Drawing.Point(144, 90);
+            this.txtCaso.Location = new System.Drawing.Point(130, 61);
             this.txtCaso.Name = "txtCaso";
             this.txtCaso.Size = new System.Drawing.Size(195, 20);
             this.txtCaso.TabIndex = 8;
@@ -116,7 +121,7 @@
             // cmbMedicos
             // 
             this.cmbMedicos.FormattingEnabled = true;
-            this.cmbMedicos.Location = new System.Drawing.Point(144, 126);
+            this.cmbMedicos.Location = new System.Drawing.Point(130, 97);
             this.cmbMedicos.Name = "cmbMedicos";
             this.cmbMedicos.Size = new System.Drawing.Size(195, 21);
             this.cmbMedicos.TabIndex = 9;
@@ -125,51 +130,56 @@
             // 
             this.dtpFechaCita.CustomFormat = "dd/MM/yyyy HH:mm";
             this.dtpFechaCita.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpFechaCita.Location = new System.Drawing.Point(144, 160);
+            this.dtpFechaCita.Location = new System.Drawing.Point(130, 136);
             this.dtpFechaCita.Name = "dtpFechaCita";
-            this.dtpFechaCita.Size = new System.Drawing.Size(200, 20);
+            this.dtpFechaCita.Size = new System.Drawing.Size(195, 20);
             this.dtpFechaCita.TabIndex = 10;
             // 
             // txtBuscarCita
             // 
-            this.txtBuscarCita.Location = new System.Drawing.Point(144, 403);
+            this.txtBuscarCita.Location = new System.Drawing.Point(701, 38);
             this.txtBuscarCita.Name = "txtBuscarCita";
             this.txtBuscarCita.Size = new System.Drawing.Size(168, 20);
             this.txtBuscarCita.TabIndex = 11;
             // 
             // txtRecibo
             // 
-            this.txtRecibo.Location = new System.Drawing.Point(455, 50);
+            this.txtRecibo.Location = new System.Drawing.Point(613, 121);
             this.txtRecibo.Multiline = true;
             this.txtRecibo.Name = "txtRecibo";
-            this.txtRecibo.Size = new System.Drawing.Size(309, 339);
+            this.txtRecibo.Size = new System.Drawing.Size(309, 268);
             this.txtRecibo.TabIndex = 12;
             // 
             // btnRegistrarCita
             // 
-            this.btnRegistrarCita.Location = new System.Drawing.Point(345, 85);
+            this.btnRegistrarCita.BackColor = System.Drawing.Color.Lime;
+            this.btnRegistrarCita.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegistrarCita.Location = new System.Drawing.Point(342, 27);
             this.btnRegistrarCita.Name = "btnRegistrarCita";
-            this.btnRegistrarCita.Size = new System.Drawing.Size(94, 54);
+            this.btnRegistrarCita.Size = new System.Drawing.Size(119, 54);
             this.btnRegistrarCita.TabIndex = 13;
             this.btnRegistrarCita.Text = "Registrar Cita";
-            this.btnRegistrarCita.UseVisualStyleBackColor = true;
+            this.btnRegistrarCita.UseVisualStyleBackColor = false;
             this.btnRegistrarCita.Click += new System.EventHandler(this.btnRegistrarCita_Click_1);
             // 
             // btnBuscarCita
             // 
-            this.btnBuscarCita.Location = new System.Drawing.Point(342, 411);
+            this.btnBuscarCita.BackColor = System.Drawing.Color.Yellow;
+            this.btnBuscarCita.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBuscarCita.Location = new System.Drawing.Point(701, 64);
             this.btnBuscarCita.Name = "btnBuscarCita";
-            this.btnBuscarCita.Size = new System.Drawing.Size(75, 23);
+            this.btnBuscarCita.Size = new System.Drawing.Size(101, 40);
             this.btnBuscarCita.TabIndex = 14;
             this.btnBuscarCita.Text = "Buscar";
-            this.btnBuscarCita.UseVisualStyleBackColor = true;
+            this.btnBuscarCita.UseVisualStyleBackColor = false;
             this.btnBuscarCita.Click += new System.EventHandler(this.btnBuscarCita_Click_1);
             // 
             // Citas_y_Búsqueda
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.ClientSize = new System.Drawing.Size(972, 450);
             this.Controls.Add(this.btnBuscarCita);
             this.Controls.Add(this.btnRegistrarCita);
             this.Controls.Add(this.txtRecibo);
