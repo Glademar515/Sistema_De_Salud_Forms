@@ -17,7 +17,7 @@ namespace Sistema_De_Salud_Forms
             NombreCompleto = nombreCompleto;
         }
 
-        //DEVOLVER VALORES AL FORMULARIO
+        //DEVOLVER VALORES DE NOMBRES AL FORMULARIO
         public override string ToString()
         {
             return NombreCompleto;

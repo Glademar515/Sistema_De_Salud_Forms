@@ -7,7 +7,7 @@ namespace Sistema_De_Salud_Forms
     public class ClinicaManager
     {
         private static ClinicaManager _instancia;
-        private int _contadorCitas = 0;
+        private int PRIVcontadorCitas = 0;
 
         public List<Paciente> Pacientes { get; private set; }
         public List<Medico> Medicos { get; private set; }
@@ -20,11 +20,12 @@ namespace Sistema_De_Salud_Forms
             Medicos = new List<Medico>
             {
                 new Medico("Dr. Carlos Ramos"),
-                new Medico("Dra. Lucía Paredes"),
+                new Medico("Dra. Lucía Caminos"),
                 new Medico("Dr. Jorge Mendoza")
             };
         }
 
+        //LLAMAR UNICA INSTANCIA
         public static ClinicaManager ObtenerInstancia()
         {
             if (_instancia == null)
@@ -34,10 +35,11 @@ namespace Sistema_De_Salud_Forms
             return _instancia;
         }
 
+        //GENERAR CODIGO DE CITA
         public string GenerarCodigoCita()
         {
-            _contadorCitas++;
-            return $"CIT-{_contadorCitas:000}";
+            PRIVcontadorCitas++;
+            return $"CIT-{PRIVcontadorCitas:000}";
         }
 
         public Cita BuscarCitaPorCodigo(string codigo)

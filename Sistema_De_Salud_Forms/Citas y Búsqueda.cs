@@ -9,13 +9,23 @@ namespace Sistema_De_Salud_Forms
         public Citas_y_Búsqueda()
         {
             InitializeComponent();
+            ConfigurarEventos();
+            CargarDatosIniciales();
+        }
 
+        // --- Configuración y carga ---
+
+        private void ConfigurarEventos()
+        {
             cmbPacientes.Enter += (s, e) => CargarPacientes();
             cmbPacientes.DropDown += (s, e) => CargarPacientes();
 
             cmbMedicos.Enter += (s, e) => CargarMedicos();
             cmbMedicos.DropDown += (s, e) => CargarMedicos();
+        }
 
+        private void CargarDatosIniciales()
+        {
             CargarPacientes();
             CargarMedicos();
             RefrescarTablaCitas();
@@ -34,15 +44,15 @@ namespace Sistema_De_Salud_Forms
                 cmbPacientes.Items.Add(p);
             }
 
-            if (seleccionado != null)
+            if (seleccionado == null)
+                return;
+
+            foreach (var item in cmbPacientes.Items)
             {
-                foreach (var item in cmbPacientes.Items)
+                if (item is Paciente p && p.Dni == seleccionado.Dni)
                 {
-                    if (item is Paciente p && p.Dni == seleccionado.Dni)
-                    {
-                        cmbPacientes.SelectedItem = item;
-                        break;
-                    }
+                    cmbPacientes.SelectedItem = item;
+                    break;
                 }
             }
         }
@@ -60,15 +70,15 @@ namespace Sistema_De_Salud_Forms
                 cmbMedicos.Items.Add(m);
             }
 
-            if (seleccionado != null)
+            if (seleccionado == null)
+                return;
+
+            foreach (var item in cmbMedicos.Items)
             {
-                foreach (var item in cmbMedicos.Items)
+                if (item is Medico m && m.NombreCompleto == seleccionado.NombreCompleto)
                 {
-                    if (item is Medico m && m.NombreCompleto == seleccionado.NombreCompleto)
-                    {
-                        cmbMedicos.SelectedItem = item;
-                        break;
-                    }
+                    cmbMedicos.SelectedItem = item;
+                    break;
                 }
             }
         }
@@ -83,6 +93,8 @@ namespace Sistema_De_Salud_Forms
                 dgvCitas.DataSource = manager.Citas.ToList();
             }
         }
+
+        // --- Acciones de botones ---
 
         private void btnRegistrarCita_Click_1(object sender, EventArgs e)
         {
@@ -127,9 +139,7 @@ namespace Sistema_De_Salud_Forms
             RefrescarTablaCitas();
 
             txtRecibo.Text = nuevaCita.GenerarRecibo();
-
-            txtCaso.Clear();
-            txtCaso.Focus();
+            LimpiarCampoCaso();
         }
 
         private void btnBuscarCita_Click_1(object sender, EventArgs e)
@@ -152,6 +162,12 @@ namespace Sistema_De_Salud_Forms
             }
 
             txtRecibo.Text = encontrada.GenerarRecibo();
+        }
+
+        private void LimpiarCampoCaso()
+        {
+            txtCaso.Clear();
+            txtCaso.Focus();
         }
     }
 }
