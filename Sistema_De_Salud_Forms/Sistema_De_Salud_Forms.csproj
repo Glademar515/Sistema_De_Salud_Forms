@@ -64,6 +64,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Citas y Búsqueda.resx">
+      <DependentUpon>Citas y Búsqueda.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="RegistrarPacientes.resx">
       <DependentUpon>RegistrarPacientes.cs</DependentUpon>
     </EmbeddedResource>
