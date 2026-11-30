@@ -6,8 +6,6 @@ using System.Threading.Tasks;
 
 namespace Sistema_De_Salud_Forms
 {
-    using System.Collections.Generic;
-
     public class ClinicaManager
     {
         private static ClinicaManager _instancia;
@@ -18,21 +16,6 @@ namespace Sistema_De_Salud_Forms
         private ClinicaManager()
         {
             Pacientes = new List<Paciente>();
-
-            var dermatologia = new EspecialidadesMedico("Dermatología");
-            var traumatologia = new EspecialidadesMedico("Traumatología");
-            var psiquiatria = new EspecialidadesMedico("Psiquiatría");
-            var quirurgica = new EspecialidadesMedico("Quirúrgica");
-            var medicina = new EspecialidadesMedico("Medicina");
-
-            Medicos = new List<Medico>
-        {
-            new Medico { Nombre = "Dr. Carlos Mendoza", Especialidad = dermatologia },
-            new Medico { Nombre = "Dra. Valeria Ríos", Especialidad = traumatologia },
-            new Medico { Nombre = "Dr. Jorge Paredes", Especialidad = psiquiatria },
-            new Medico { Nombre = "Dra. Elena Torres", Especialidad = quirurgica },
-            new Medico { Nombre = "Dr. Luis Salazar", Especialidad = medicina }
-        };
         }
 
         public static ClinicaManager ObtenerInstancia()

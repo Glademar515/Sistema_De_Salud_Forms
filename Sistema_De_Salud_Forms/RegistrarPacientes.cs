@@ -44,14 +44,7 @@ namespace Sistema_De_Salud_Forms
             }
 
             var manager = ClinicaManager.ObtenerInstancia();
-            manager.Pacientes.Add(new Paciente
-            {
-                Nombre = nombre,
-                Apellidos = apellidos,
-                Edad = edad,
-                Dni = dni,
-                Telefono = telefono
-            });
+            manager.Pacientes.Add(new Paciente(nombre, apellidos, edad, dni, telefono));
 
             dgvPacientes.DataSource = null;
             dgvPacientes.DataSource = manager.Pacientes;

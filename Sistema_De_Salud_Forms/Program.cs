@@ -16,7 +16,7 @@ namespace Sistema_De_Salud_Forms
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Pacientes_y_Médicos());
+            Application.Run(new RegistrarPacientes());
         }
     }
 }
