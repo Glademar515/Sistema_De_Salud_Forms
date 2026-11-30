@@ -153,6 +153,7 @@
             this.btnRegistrarCita.TabIndex = 13;
             this.btnRegistrarCita.Text = "Registrar Cita";
             this.btnRegistrarCita.UseVisualStyleBackColor = true;
+            this.btnRegistrarCita.Click += new System.EventHandler(this.btnRegistrarCita_Click_1);
             // 
             // btnBuscarCita
             // 
@@ -162,6 +163,7 @@
             this.btnBuscarCita.TabIndex = 14;
             this.btnBuscarCita.Text = "Buscar";
             this.btnBuscarCita.UseVisualStyleBackColor = true;
+            this.btnBuscarCita.Click += new System.EventHandler(this.btnBuscarCita_Click_1);
             // 
             // Citas_y_Búsqueda
             // 

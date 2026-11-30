@@ -46,6 +46,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Cita.cs" />
     <Compile Include="Citas y Búsqueda.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -53,7 +54,6 @@
       <DependentUpon>Citas y Búsqueda.cs</DependentUpon>
     </Compile>
     <Compile Include="ClinicaManager.cs" />
-    <Compile Include="EspecialidadesMedico.cs" />
     <Compile Include="Medico.cs" />
     <Compile Include="Paciente.cs" />
     <Compile Include="RegistrarPacientes.cs">

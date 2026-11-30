@@ -8,15 +8,17 @@ namespace Sistema_De_Salud_Forms
 {
     internal static class Program
     {
-        /// <summary>
-        /// Punto de entrada principal para la aplicación.
-        /// </summary>
         [STAThread]
         static void Main()
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new RegistrarPacientes());
+
+            var formPacientes = new RegistrarPacientes();
+            var formCitas = new Citas_y_Búsqueda();
+
+            formCitas.Show();
+            Application.Run(formPacientes);
         }
     }
 }

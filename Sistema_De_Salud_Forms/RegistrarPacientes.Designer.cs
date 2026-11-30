@@ -146,7 +146,7 @@
             this.btnRegistrarPaciente.UseVisualStyleBackColor = true;
             this.btnRegistrarPaciente.Click += new System.EventHandler(this.btnRegistrarPaciente_Click);
             // 
-            // Pacientes_y_Médicos
+            // RegistrarPacientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -163,7 +163,7 @@
             this.Controls.Add(this.lblEdad);
             this.Controls.Add(this.lblApellidos);
             this.Controls.Add(this.lblNombre);
-            this.Name = "Pacientes_y_Médicos";
+            this.Name = "RegistrarPacientes";
             this.Text = "Pacientes_y_Médicos";
             ((System.ComponentModel.ISupportInitialize)(this.dgvPacientes)).EndInit();
             this.ResumeLayout(false);
